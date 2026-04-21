@@ -1,0 +1,38 @@
+{
+	// Web GMSD Toolsets — Get My Shit Done (Web Edition)
+
+	"web-gmsd-full": {
+		"tools": [
+			"mcp_context7_resolve-library-id",
+			"mcp_context7_query-docs",
+			"get_errors",
+			"get_changed_files"
+		],
+		"description": "Vollständiges Web GMSD Toolset — Context7 + Errors + Git",
+		"icon": "globe"
+	},
+
+	"web-gmsd-github": {
+		"tools": [
+			"mcp_github_create_pull_request",
+			"mcp_github_create_issue",
+			"mcp_github_update_issue",
+			"mcp_github_list_issues",
+			"mcp_github_search_issues",
+			"mcp_github_create_branch",
+			"mcp_github_list_pull_requests",
+			"get_changed_files"
+		],
+		"description": "GitHub Integration — Issues, PRs, Branches",
+		"icon": "github"
+	},
+
+	"web-gmsd-docs": {
+		"tools": [
+			"mcp_context7_resolve-library-id",
+			"mcp_context7_query-docs"
+		],
+		"description": "Context7 Docs Lookup — Library Docs nachschlagen",
+		"icon": "book"
+	}
+}

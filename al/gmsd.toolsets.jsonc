@@ -1,0 +1,63 @@
+{
+	// GMSD Toolsets — Get My Shit Done
+	// Vordefinierte Tool-Gruppen für die GMSD Workflows
+
+	"gmsd-full": {
+		"tools": [
+			"al_build",
+			"al_publish",
+			"al_getdiagnostics",
+			"refreshXlf",
+			"saveTranslatedTexts",
+			"getTextsToTranslate",
+			"getTranslatedTextsByState",
+			"getGlossaryTerms",
+			"createLanguageXlf",
+			"get_errors",
+			"get_changed_files"
+		],
+		"description": "Vollständiges GMSD Toolset — Build, Translate, Deploy",
+		"icon": "rocket"
+	},
+
+	"gmsd-build": {
+		"tools": [
+			"al_build",
+			"al_getdiagnostics",
+			"get_errors",
+			"refreshXlf",
+			"saveTranslatedTexts",
+			"getTextsToTranslate"
+		],
+		"description": "Build & Translate — Kompilieren und Übersetzen",
+		"icon": "tools"
+	},
+
+	"gmsd-devops": {
+		"tools": [
+			"mcp_ado_wit_create_work_item",
+			"mcp_ado_wit_update_work_item",
+			"mcp_ado_wit_get_work_item",
+			"mcp_ado_wit_my_work_items",
+			"mcp_ado_wit_add_work_item_comment",
+			"mcp_ado_repo_create_pull_request",
+			"mcp_ado_repo_list_branches_by_repo",
+			"mcp_ado_search_workitem",
+			"get_changed_files"
+		],
+		"description": "DevOps Integration — Work Items, PRs, Branches",
+		"icon": "git-pull-request"
+	},
+
+	"gmsd-debug": {
+		"tools": [
+			"al_build",
+			"al_debug",
+			"al_setbreakpoint",
+			"al_getdiagnostics",
+			"get_errors"
+		],
+		"description": "Debug Toolset — Fehler finden und fixen",
+		"icon": "bug"
+	}
+}
